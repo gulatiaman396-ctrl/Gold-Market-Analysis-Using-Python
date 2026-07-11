@@ -1,0 +1,11 @@
+========== GOLD MARKET ANALYSIS ==========
+
+Highest Price : 2089.2
+Lowest Price : 255.1
+Average Close : 1040.3
+Highest Volume : 816531
+Lowest Volume : 0
+Highest Price Date : 2020-08-07
+Lowest Price Date : 2001-02-16
+Total Buy Signals : 61
+Total Sell Signals : 61
